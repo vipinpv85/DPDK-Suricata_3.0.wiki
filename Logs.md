@@ -1,4 +1,4 @@
-`
+```
 3/7/2019 -- 14:16:23 - <Notice> - DPDK Version: DPDK 17.11.3
 3/7/2019 -- 14:16:23 - <Notice> - ----- Global DPDK-INTEL Config -----
 3/7/2019 -- 14:16:23 - <Notice> -  Number Of Ports  : 2
@@ -41,9 +41,9 @@
 3/7/2019 -- 14:17:34 - <Notice> -  ----------------------------------------------------------
 3/7/2019 -- 14:17:34 - <Notice> - Stats for '0000:09:00.0':  pkts: 0, drop: 0 (-nan%), invalid chksum: 0
 3/7/2019 -- 14:17:34 - <Notice> - Stats for '0000:0a:00.0':  pkts: 0, drop: 0 (-nan%), invalid chksum: 0
-`
+```
 
-`
+```
 # suricata --dpdkintel -c /etc/suricata/suricata.yaml 
 EAL: Detected lcore 0 as core 0 on socket 0
 EAL: Detected lcore 1 as core 1 on socket 0
@@ -179,4 +179,4 @@ PMD: ixgbe_set_rx_function(): Vector rx enabled, please make sure RX burst size 
 [10434] 20/10/2016 -- 23:59:08 - (source-dpdkintel.c:200) <Notice> (DpdkIntelDumpCounters) --  ---------------------------------------------------------- 
 [10428] 20/10/2016 -- 23:59:10 - (util-device.c:265) <Notice> (LiveDeviceListClean) -- Stats for '0000:03:00.0':  pkts: 0, drop: 0 (-nan%), invalid chksum: 0
 [10428] 20/10/2016 -- 23:59:10 - (util-device.c:265) <Notice> (LiveDeviceListClean) -- Stats for '0000:03:00.1':  pkts: 0, drop: 0 (-nan%), invalid chksum: 0
-`
+```
