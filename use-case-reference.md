@@ -1,0 +1,2 @@
+ - https://www.slideshare.net/vipinpv85/dpdk-iot-packet-analyzer
+ - https://www.slideshare.net/vipinpv85/porting-idsips-to-work-with-dpdk
