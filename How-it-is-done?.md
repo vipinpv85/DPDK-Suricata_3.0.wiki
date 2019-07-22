@@ -1,0 +1,1 @@
+- https://www.slideshare.net/vipinpv85/dpdk-frame-pipeline-for-ips-ids-suricata
