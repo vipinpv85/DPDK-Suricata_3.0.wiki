@@ -1,0 +1,3 @@
+ - Worker mode for IDS|IPS|BYPASS modes.
+ - RX-TX threads for packet interface with DPDK ports.
+ - pre-parse and rule filter to allow desired packets
