@@ -1,2 +1,4 @@
+ - [ ] IP reassembly for ipv4 and ipv6
+ - [ ] Flatten buffer to avoid virtual address fragmentation for zero copy mode
  - [ ] with eventdev for Load Balancer for parallel, ordered and atomic flow
  - [ ] integrate hyperscan lookup with pattern|packet matching (https://github.com/vipinpv85/DPDK-HYPERSCAN-SAMPL)
