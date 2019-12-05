@@ -1,3 +1,5 @@
  - Worker mode for IDS|IPS|BYPASS modes.
  - RX-TX threads for packet interface with DPDK ports.
- - pre-parse and rule filter to allow desired packets
+ - pre-parse and rule filter to allow desired packets.
+ - build ACL key for ipv4 and ipv6 and do DPDK ACL loookup before enqueue to suricata.
+ - Bypass Suricata stages for non IP packets (need to check if Suricata supports non IP packets).
